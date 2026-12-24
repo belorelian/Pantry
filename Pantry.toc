@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: |cffe8b04cPantry|r
+## Notes: Shows what you can cook from what's in your bags, assuming you just buy the vendor spices, flour, water and milk.
+## Author: Belorelian
+## Version: 1.1.0
+## IconTexture: Interface\Icons\INV_Misc_Food_15
+## AddonCompartmentFunc: Pantry_OnAddonCompartmentClick
+## SavedVariables: PantryDB
+## SavedVariablesPerCharacter: PantryCharDB
+
+Data.lua
+Core.lua
+Minimap.lua
+UI.lua
